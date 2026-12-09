@@ -6,7 +6,7 @@ It is a static site (plain HTML, CSS and JavaScript). No build step.
 ## Put it online with GitHub Pages (free)
 1. Create a GitHub account and click **New repository**. Name it e.g. `lumora`, set it to **Public**, tick **Add a README** (or leave it empty).
 2. Click **Add file → Upload files** and drop in everything from this folder:
-   `index.html`, `config.js`, `manifest.webmanifest`, `sw.js`, `icon.svg`, `icon-192.png`, `icon-512.png`. Commit.
+   `index.html`, `privacy.html`, `LICENSE`, `config.js`, `manifest.webmanifest`, `sw.js`, `icon.svg`, `icon-192.png`, `icon-512.png`. Commit.
 3. Go to **Settings → Pages**. Under *Build and deployment* choose **Deploy from a branch**, branch `main`, folder `/ (root)`. Save.
 4. After a minute your site is at `https://YOUR-USERNAME.github.io/lumora/`.
 5. Open it on a phone and choose **Add to Home Screen** to install it like an app. It also works offline after the first visit.
@@ -30,5 +30,6 @@ Settings → Pages → Custom domain, then add the DNS records GitHub shows you.
 These pieces need a service like Supabase or Firebase (free plans exist) and an AI API key kept on a server, never in this file.
 
 ## Before you invite students
-- Add a privacy policy. Many users are minors; in the EU children under 16 may need parental consent.
+- Open `privacy.html` and `LICENSE` and replace `[YOUR NAME]`, `[YOUR EMAIL]`, `[JOUW NAAM]` and `[JOUW E-MAILADRES]` with your own details. Have the policy checked by someone qualified if you can.
+- If you switch on accounts, AI or analytics later, update the privacy policy first.
 - The questions were written for this app. Check them before using them for exams.
