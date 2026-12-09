@@ -30,6 +30,6 @@ Settings → Pages → Custom domain, then add the DNS records GitHub shows you.
 These pieces need a service like Supabase or Firebase (free plans exist) and an AI API key kept on a server, never in this file.
 
 ## Before you invite students
-- Open `privacy.html` and `LICENSE` and replace `[YOUR NAME]`, `[YOUR EMAIL]`, `[JOUW NAAM]` and `[JOUW E-MAILADRES]` with your own details. Have the policy checked by someone qualified if you can.
+- Open `privacy.html` and `LICENSE` and replace `[lumora]`, `[jazoon141@outlook.com]`, `[lumora]` and `[jazoon141@outlook.com]` with your own details. Have the policy checked by someone qualified if you can.
 - If you switch on accounts, AI or analytics later, update the privacy policy first.
 - The questions were written for this app. Check them before using them for exams.
